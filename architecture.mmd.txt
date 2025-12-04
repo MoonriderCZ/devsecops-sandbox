@@ -1,0 +1,17 @@
+---
+config:
+      theme: default
+---
+flowchart TD
+    A[devsecops-sandbox] --> B[frontend/]
+    A --> C[backend/]
+    A --> D[infra/]
+    A --> E[ci/]
+    A --> F[docs/]
+    A --> G[README.md]
+
+    F --> F1[plan.md]
+    F --> F2[architecture.mmd]
+    F --> F3[runbooks/]
+    F --> F4[design/]
+    F --> F5[logs/]
